@@ -1,0 +1,2 @@
+lunch|100.0|food
+petrol|200.0|travels
