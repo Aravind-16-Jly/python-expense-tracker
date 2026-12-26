@@ -70,3 +70,4 @@ concepts to a practical, real-world project.
 Aravind Komire
 
 GitHub: https://github.com/Aravind-16-Jly
+Linkedin: Linkedin.com/in/aravind-komire-a70a48351/
