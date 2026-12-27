@@ -5,14 +5,15 @@ to record and manage daily expenses.
 
 Currently under development.
 
-## ✅ Completed Features — Day 1
+## ✅ Completed Features 
 
 - Add new expenses
 - View saved expenses
 - Store expenses using text files
-- Main program to manage application flow
 - Basic exception handling
-
+- delete expenses
+- total expenses
+- Main program to manage application flow
 ## 📚 Concepts Applied
 
 - Python Functions
@@ -30,6 +31,8 @@ python-expense-tracker/
 ├── main.py
 ├── add_expenses.py
 ├── view_expenses.py
+|-- total_expense.py
+|-- delete_expenses.py
 ├── README.md
 └── .gitignore
 ```
@@ -44,16 +47,6 @@ python-expense-tracker/
 ```bash
 python main.py
 ```
-
-## 🎯 Upcoming Features
-
-- Calculate total expenses
-- Delete expenses
-- Update expenses
-- Search expenses
-- Filter expenses by category
-- Monthly expense summary
-- Budget tracking
 
 ## 💡 Learning Objective
 
