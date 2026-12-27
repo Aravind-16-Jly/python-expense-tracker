@@ -19,4 +19,5 @@ def view_expenses():
     except FileNotFoundError :
         print("no expenses found")
     
-view_expenses()
+if __name__ == "__main__":
+    view_expenses()
